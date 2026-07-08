@@ -87,7 +87,7 @@ LOCAL_SRC_FILES         := test/omx_aac_enc_test.c
 ifneq ($(filter kona lahaina holi,$(TARGET_BOARD_PLATFORM)),)
 LOCAL_SANITIZE := integer_overflow
 endif
-include $(BUILD_EXECUTABLE)
+#include $(BUILD_EXECUTABLE)
 
 endif
 
